@@ -13,17 +13,9 @@ declare(strict_types=1);
 
 namespace Vendor\Package;
 
-use Vendor\Package\{ClassA, ClassB, ClassC};
-use Vendor\Package\SomeNamespace\ClassD;
-use Vendor\Package\AnotherNamespace\ClassE as E;
-
-/**
- * FooBar is an example class.
- */
-class FooBar
-{
-    // ... additional PHP code ...
-}
+use Vendor\Package\ClassA
+use Vendor\Package\SomeNamespace\ClassB;
+use Vendor\Package\AnotherNamespace\ClassC;
 ```
 
 ## Defining Classes
@@ -32,10 +24,10 @@ class FooBar
 
 // ...
 
-class ClassName extends ParentClass implements
-    \ArrayAccess,
-    \Countable,
-    \Serializable
+/**
+ * FooBar is an example class.
+ */
+class Foo extends Bar implements FooInterface
 {
     // constants, properties, methods
 }
